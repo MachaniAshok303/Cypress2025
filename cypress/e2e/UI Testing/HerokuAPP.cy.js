@@ -20,5 +20,7 @@ describe('HerokuAPP',()=>
     }
     )
         cy.get('header').should('be.visible')
+        cy.get('class="getting-started has-dropdown"').click();
+        
     })
 })

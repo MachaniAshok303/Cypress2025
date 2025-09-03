@@ -12,6 +12,6 @@
   "license": "ISC",
   "devDependencies": {
     "ajv": "^8.17.1",
-    "cypress": "^15.0.0"
+    "cypress": "^15.1.0"
   }
 }

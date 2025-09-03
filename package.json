@@ -1,0 +1,17 @@
+{
+  "name": "cypressautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "author": "Ashok",
+  "license": "ISC",
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "cypress": "^15.0.0"
+  }
+}
